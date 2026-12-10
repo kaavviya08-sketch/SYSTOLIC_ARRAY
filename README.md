@@ -1,4 +1,4 @@
-# 2×2 Systolic Arra
+# 2×2 Systolic Array
 
 This repository contains the source files and selected Vivado evidence available in the supplied Day 1 project archive.
 
