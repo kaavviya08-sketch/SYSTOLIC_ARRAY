@@ -1,0 +1,12 @@
+Time resolution is 1 ps
+======================================
+ Integrated 2x2 Systolic Array Test
+======================================
+FSM entered COMPUTE at time 135000
+--------------------------------------
+Captured result matrix:
+[19 22]
+[43 50]
+--------------------------------------
+PASS: Integrated matrix multiplication verified.
+$finish called at time : 206 ns : File "C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sim_1/new/top_tb.v" Line 188

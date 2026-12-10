@@ -1,0 +1,51 @@
+Vivado Simulator v2025.2
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Users/Kaavviya/Downloads/2025.2/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot top_tb_behav xil_defaultlib.top_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.input_buffer
+Compiling module xil_defaultlib.control_unit
+Compiling module xil_defaultlib.partial_product_default
+Compiling module xil_defaultlib.partial_product(ROW=1)
+Compiling module xil_defaultlib.partial_product(ROW=2)
+Compiling module xil_defaultlib.partial_product(ROW=3)
+Compiling module xil_defaultlib.partial_product(ROW=4)
+Compiling module xil_defaultlib.partial_product(ROW=5)
+Compiling module xil_defaultlib.partial_product(ROW=6)
+Compiling module xil_defaultlib.partial_product(ROW=7)
+Compiling module xil_defaultlib.partial_product(ROW=8)
+Compiling module xil_defaultlib.partial_product(ROW=9)
+Compiling module xil_defaultlib.partial_product(ROW=10)
+Compiling module xil_defaultlib.partial_product(ROW=11)
+Compiling module xil_defaultlib.partial_product(ROW=12)
+Compiling module xil_defaultlib.partial_product(ROW=13)
+Compiling module xil_defaultlib.partial_product(ROW=14)
+Compiling module xil_defaultlib.partial_product(ROW=15)
+Compiling module xil_defaultlib.fulladder
+Compiling module xil_defaultlib.carry_save_adder_default
+Compiling module xil_defaultlib.csa_reduce_default
+Compiling module xil_defaultlib.csa_reduce(N_IN=12)
+Compiling module xil_defaultlib.csa_reduce(N_IN=8)
+Compiling module xil_defaultlib.csa_reduce(N_IN=6)
+Compiling module xil_defaultlib.csa_reduce(N_IN=4)
+Compiling module xil_defaultlib.csa_reduce(N_IN=3)
+Compiling module xil_defaultlib.fulladder4
+Compiling module xil_defaultlib.fulladder32
+Compiling module xil_defaultlib.signed_multiplier
+Compiling module xil_defaultlib.fulladder33
+Compiling module xil_defaultlib.pe_dff
+Compiling module xil_defaultlib.pe_register(WIDTH=33)
+Compiling module xil_defaultlib.accumulator
+Compiling module xil_defaultlib.pe_register_default
+Compiling module xil_defaultlib.pe
+Compiling module xil_defaultlib.systolic_array
+Compiling module xil_defaultlib.top
+Compiling module xil_defaultlib.top_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot top_tb_behav

@@ -1,0 +1,11 @@
+Integrated 2x2 Systolic Array Test
+Time resolution: 1 ps
+
+FSM entered COMPUTE at time 135000
+Captured result matrix:
+[19 22]
+[43 50]
+
+PASS: Integrated matrix multiplication verified.
+$finish called at time 206 ns
+Source log: simulation/logs/simulate.log

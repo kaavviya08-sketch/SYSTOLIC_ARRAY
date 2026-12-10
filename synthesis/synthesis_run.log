@@ -1,0 +1,361 @@
+
+*** Running vivado
+    with args -log top.vds -m64 -product Vivado -mode batch -messageDb vivado.pb -notrace -source top.tcl
+
+
+
+****** Vivado v2025.2 (64-bit)
+  **** SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+  **** IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+  **** SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+  **** Start of session at: Tue Dec  1 20:18:52 2026
+    ** Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+    ** Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+
+source top.tcl -notrace
+create_project: Time (s): cpu = 00:00:21 ; elapsed = 00:00:19 . Memory (MB): peak = 542.215 ; gain = 221.035
+Command: read_checkpoint -auto_incremental -incremental {C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/utils_1/imports/synth_1/systolic_array.dcp}
+INFO: [Vivado 12-5825] Read reference checkpoint from C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/utils_1/imports/synth_1/systolic_array.dcp for incremental synthesis
+INFO: [Vivado 12-7989] Please ensure there are no constraint changes
+Command: synth_design -top top -part xc7z020clg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 26924
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 1319.559 ; gain = 541.156
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-6901] identifier 'compute_en' is used before its declaration [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/new/top.v:30]
+WARNING: [Synth 8-6901] identifier 'compute_en' is used before its declaration [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/new/top.v:36]
+INFO: [Synth 8-6157] synthesizing module 'top' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/new/top.v:4]
+INFO: [Synth 8-6157] synthesizing module 'input_buffer' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/Geethanjali systolic_array/systolic_array/systolic_array.srcs/sources_1/new/input_buffer.v:1]
+INFO: [Synth 8-155] case statement is not full and has no default [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/Geethanjali systolic_array/systolic_array/systolic_array.srcs/sources_1/new/input_buffer.v:80]
+INFO: [Synth 8-6155] done synthesizing module 'input_buffer' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/Geethanjali systolic_array/systolic_array/systolic_array.srcs/sources_1/new/input_buffer.v:1]
+INFO: [Synth 8-6157] synthesizing module 'control_unit' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/Shriarya_Module4_Day1/control_unit.v:13]
+INFO: [Synth 8-6155] done synthesizing module 'control_unit' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/Shriarya_Module4_Day1/control_unit.v:13]
+INFO: [Synth 8-6157] synthesizing module 'systolic_array' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/rtl/systolic_array.v:7]
+INFO: [Synth 8-6157] synthesizing module 'pe' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/pe.v:3]
+INFO: [Synth 8-6157] synthesizing module 'signed_multiplier' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/signed_multiplier.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 0 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized0' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 1 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized0' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized1' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 2 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized1' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized2' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized2' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized3' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized3' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized4' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 5 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized4' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized5' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 6 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized5' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized6' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 7 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized6' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized7' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized7' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized8' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 9 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized8' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized9' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 10 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized9' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized10' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 11 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized10' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized11' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized11' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized12' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 13 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized12' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized13' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 14 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized13' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'partial_product__parameterized14' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+	Parameter ROW bound to: 15 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'partial_product__parameterized14' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/partial_product.v:4]
+INFO: [Synth 8-6157] synthesizing module 'csa_reduce' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+	Parameter N_IN bound to: 17 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'carry_save_adder' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/carry_save_adder.v:4]
+	Parameter WIDTH bound to: 32 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'fulladder' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/fulladder.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'fulladder' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/fulladder.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'carry_save_adder' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/carry_save_adder.v:4]
+INFO: [Synth 8-6155] done synthesizing module 'csa_reduce' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+INFO: [Synth 8-6157] synthesizing module 'csa_reduce__parameterized0' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+	Parameter N_IN bound to: 12 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'csa_reduce__parameterized0' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+INFO: [Synth 8-6157] synthesizing module 'csa_reduce__parameterized1' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+	Parameter N_IN bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'csa_reduce__parameterized1' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+INFO: [Synth 8-6157] synthesizing module 'csa_reduce__parameterized2' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+	Parameter N_IN bound to: 6 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'csa_reduce__parameterized2' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+INFO: [Synth 8-6157] synthesizing module 'csa_reduce__parameterized3' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+	Parameter N_IN bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'csa_reduce__parameterized3' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+INFO: [Synth 8-6157] synthesizing module 'csa_reduce__parameterized4' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+	Parameter N_IN bound to: 3 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'csa_reduce__parameterized4' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/csa_reduce.v:3]
+INFO: [Synth 8-6157] synthesizing module 'fulladder32' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/fulladder32.v:3]
+INFO: [Synth 8-6157] synthesizing module 'fulladder4' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/fulladder4.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'fulladder4' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/fulladder4.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'fulladder32' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/fulladder32.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'signed_multiplier' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/signed_multiplier.v:4]
+INFO: [Synth 8-6157] synthesizing module 'accumulator' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/accumulator.v:3]
+INFO: [Synth 8-6157] synthesizing module 'fulladder33' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/fulladder33.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'fulladder33' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/fulladder33.v:3]
+INFO: [Synth 8-6157] synthesizing module 'pe_register' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/pe_register.v:3]
+	Parameter WIDTH bound to: 33 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'pe_dff' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/pe_dff.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pe_dff' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/pe_dff.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pe_register' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/pe_register.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'accumulator' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/accumulator.v:3]
+INFO: [Synth 8-6157] synthesizing module 'pe_register__parameterized0' [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/pe_register.v:3]
+	Parameter WIDTH bound to: 17 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'pe_register__parameterized0' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/pe_register.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'pe' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/imports/rtl/pe.v:3]
+INFO: [Synth 8-6155] done synthesizing module 'systolic_array' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/rtl/systolic_array.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'top' (0#1) [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/sources_1/new/top.v:4]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1444.637 ; gain = 666.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1444.637 ; gain = 666.234
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:17 ; elapsed = 00:00:19 . Memory (MB): peak = 1444.637 ; gain = 666.234
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.550 . Memory (MB): peak = 1444.637 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/constrs_1/imports/constraints/pe_timing.xdc]
+Finished Parsing XDC File [C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/constrs_1/imports/constraints/pe_timing.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.036 . Memory (MB): peak = 1525.316 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.249 . Memory (MB): peak = 1525.316 ; gain = 0.000
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:42 ; elapsed = 00:00:46 . Memory (MB): peak = 1525.316 ; gain = 746.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:42 ; elapsed = 00:00:46 . Memory (MB): peak = 1525.316 ; gain = 746.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:42 ; elapsed = 00:00:46 . Memory (MB): peak = 1525.316 ; gain = 746.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Preparing Guide Design
+---------------------------------------------------------------------------------
+CRITICAL WARNING: [Synth 8-6895] The reference checkpoint C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.srcs/utils_1/imports/synth_1/systolic_array.dcp is not suitable for use with incremental synthesis for this design. Please regenerate the checkpoint for this design with -incremental_synth switch in the same Vivado session that synth_design has been run. Synthesis will continue with the default flow
+---------------------------------------------------------------------------------
+Finished Doing Graph Differ : Time (s): cpu = 00:00:43 ; elapsed = 00:00:47 . Memory (MB): peak = 1525.316 ; gain = 746.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Preparing Guide Design : Time (s): cpu = 00:00:43 ; elapsed = 00:00:47 . Memory (MB): peak = 1525.316 ; gain = 746.914
+---------------------------------------------------------------------------------
+INFO: [Synth 8-802] inferred FSM for state register 'state_reg' in module 'control_unit'
+---------------------------------------------------------------------------------------------------
+                   State |                     New Encoding |                Previous Encoding 
+---------------------------------------------------------------------------------------------------
+                    IDLE |                              000 |                              000
+                    LOAD |                              101 |                              001
+                   CLEAR |                              100 |                              010
+                 COMPUTE |                              011 |                              011
+                  OUTPUT |                              010 |                              100
+                    DONE |                              001 |                              101
+---------------------------------------------------------------------------------------------------
+INFO: [Synth 8-3354] encoded FSM with state register 'state_reg' using encoding 'sequential' in module 'control_unit'
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:44 ; elapsed = 00:00:48 . Memory (MB): peak = 1525.316 ; gain = 746.914
+---------------------------------------------------------------------------------
+
+
+Incremental Synthesis Report Summary:
+
+1. Incremental synthesis run: no
+
+   Reason for not running incremental synthesis : 
+
+
+INFO: [Synth 8-7130] Flow is switching to default flow due to incremental criteria not met. If you would like to alter this behaviour and have the flow terminate instead, please set the following parameter config_implementation {autoIncr.Synth.RejectBehavior Terminate}
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input    2 Bit       Adders := 1     
++---XORs : 
+	   3 Input      1 Bit         XORs := 2180  
++---Registers : 
+	               33 Bit    Registers := 4     
+	               16 Bit    Registers := 8     
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 271   
++---Muxes : 
+	   2 Input   16 Bit        Muxes := 4     
+	   4 Input   16 Bit        Muxes := 4     
+	   6 Input    3 Bit        Muxes := 2     
+	   2 Input    1 Bit        Muxes := 8     
+	   4 Input    1 Bit        Muxes := 2     
+	   6 Input    1 Bit        Muxes := 6     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:31 ; elapsed = 00:02:40 . Memory (MB): peak = 1657.281 ; gain = 878.879
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:02:44 ; elapsed = 00:02:54 . Memory (MB): peak = 1684.457 ; gain = 906.055
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:03:01 ; elapsed = 00:03:12 . Memory (MB): peak = 1823.355 ; gain = 1044.953
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:03:06 ; elapsed = 00:03:18 . Memory (MB): peak = 1958.316 ; gain = 1179.914
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:03:17 ; elapsed = 00:03:28 . Memory (MB): peak = 1975.723 ; gain = 1197.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:03:17 ; elapsed = 00:03:28 . Memory (MB): peak = 1975.723 ; gain = 1197.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:03:17 ; elapsed = 00:03:29 . Memory (MB): peak = 1975.723 ; gain = 1197.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:03:17 ; elapsed = 00:03:29 . Memory (MB): peak = 1975.723 ; gain = 1197.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:03:18 ; elapsed = 00:03:29 . Memory (MB): peak = 1975.723 ; gain = 1197.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:03:18 ; elapsed = 00:03:29 . Memory (MB): peak = 1975.723 ; gain = 1197.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+-----+------+
+|      |Cell |Count |
++------+-----+------+
+|1     |BUFG |     1|
+|2     |LUT2 |    43|
+|3     |LUT3 |   434|
+|4     |LUT4 |    92|
+|5     |LUT5 |   613|
+|6     |LUT6 |  1051|
+|7     |FDRE |   465|
+|8     |IBUF |    24|
+|9     |OBUF |   134|
++------+-----+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:03:18 ; elapsed = 00:03:29 . Memory (MB): peak = 1975.723 ; gain = 1197.320
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 1 critical warnings and 0 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:51 ; elapsed = 00:03:19 . Memory (MB): peak = 1975.723 ; gain = 1116.641
+Synthesis Optimization Complete : Time (s): cpu = 00:03:18 ; elapsed = 00:03:30 . Memory (MB): peak = 1975.723 ; gain = 1197.320
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.172 . Memory (MB): peak = 1984.832 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1988.488 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: e7d9f3b7
+INFO: [Common 17-83] Releasing license: Synthesis
+92 Infos, 2 Warnings, 1 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:30 ; elapsed = 00:03:47 . Memory (MB): peak = 1988.488 ; gain = 1439.805
+INFO: [runtcl-6] Synthesis results are not added to the cache due to CRITICAL_WARNING
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.017 . Memory (MB): peak = 1988.488 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/Kaavviya/Documents/VLSI/PROJECT SYSTOLIC ARRAY/systolic_array_module3_workspace/Ram_Naren_original/SAP3/SAP3.runs/synth_1/top.dcp' has been generated.
+INFO: [Vivado 12-24828] Executing command : report_utilization -file top_utilization_synth.rpt -pb top_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Tue Dec  1 20:23:14 2026...
